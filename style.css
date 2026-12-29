@@ -162,3 +162,9 @@ footer { border-top: 1px solid var(--border); text-align: center; color: var(--m
   .two, #bookingForm { grid-template-columns: minmax(0, 1fr); }
   .wrap { padding-block: 28px; }
 }
+
+/* تحسينات اللمس على الجوال */
+@media (max-width: 560px) {
+  input:not([type="radio"]), select, textarea { font-size: 16px; min-height: 44px; }
+  button, .button { min-height: 44px; }
+}
